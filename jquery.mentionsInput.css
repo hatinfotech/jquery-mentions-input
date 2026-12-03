@@ -1,7 +1,7 @@
 
 .mentions-input-box {
   position: relative;
-  background: #fff;
+  /* background: #fff; */
 }
 
 .mentions-input-box textarea {
@@ -93,9 +93,9 @@
 
 .mentions-input-box .mentions {
   position: absolute;
-  left: 1px;
+  left: 0;
   right: 0;
-  top: 1px;
+  top: 0;
   bottom: 0;
   padding: 9px;
   color: #fff;
@@ -103,6 +103,11 @@
 
   white-space: pre-wrap;
   word-wrap: break-word;
+
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.5rem;
+  padding: 0.4375rem 1rem;
 }
 
 .mentions-input-box .mentions > div {
@@ -112,8 +117,8 @@
 }
 
 .mentions-input-box .mentions > div > strong {
-  font-weight:normal;
   background: #d8dfea;
+  font-weight: 600;
 }
 
 .mentions-input-box .mentions > div > strong > span {

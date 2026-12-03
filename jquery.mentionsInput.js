@@ -93,9 +93,9 @@
 	    //Mix the default setting with the users settings
         settings = $.extend(true, {}, defaultSettings, settings );
 
-	    //Initializes the text area target
+	    //Initializes the text area kpi-target
         function initTextarea() {
-            elmInputBox = $(domInput); //Get the text area target
+            elmInputBox = $(domInput); //Get the text area kpi-target
 
             //If the text area is already configured, return
             if (elmInputBox.attr('data-mentions-input') === 'true') {
